@@ -1,0 +1,713 @@
+* {
+  box-sizing: border-box;
+}
+/* ---------Scrollup------------ */
+#scrollUp {
+  bottom: 20px;
+  right: 20px;
+  background-image: url(Images/Scrollup.png);
+  height: 38px;
+  width: 38px;
+}
+/* ------------------top_Nav---------------------- */
+.top_Nav {
+  width: 100%;
+  height: 100px;
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#open {
+  color: white;
+  margin-left: 80px;
+  display: none;
+}
+#open .bi-list {
+  font-size: 40px;
+  font-weight: bolder;
+  color: white;
+}
+#logo {
+  width: 20%;
+  margin-left: 70px;
+}
+#logo img {
+  height: 90px;
+}
+#search {
+  width: 50%;
+}
+#search .search-box {
+  height: 50px;
+  max-width: 600px;
+  background-color: #db262a;
+  /* margin-top: 40px; */
+  position: relative;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.25);
+  border-radius: 25px;
+}
+#search .search-box input {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  border-radius: 25px;
+  background-color: white;
+  outline: none;
+  border: none;
+  padding-left: 20px;
+  font-size: 20px;
+}
+#search .search-box .icon {
+  position: absolute;
+  right: -2px;
+  top: 0;
+  width: 60px;
+  background-color: #db262a;
+  height: 100%;
+  text-align: center;
+  line-height: 50px;
+  font-size: 25px;
+  cursor: pointer;
+  border-radius: 0 25px 25px 0;
+}
+#Sale {
+  width: 130px;
+  height: 40px;
+  border: none;
+  font-size: 16px;
+  font-weight: 700;
+  background-color: #db262a;
+  color: white;
+}
+#other-icon {
+  width: 20%;
+  color: white;
+  padding-left: 50px;
+}
+.person-icon,
+.bi-cart3,
+.search_icon {
+  margin: 0 20px;
+  font-size: 35px;
+}
+.search_icon {
+  display: none;
+}
+.left {
+  width: 370px;
+  background-color: black;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  padding: 10px 20px;
+  display: none;
+  z-index: 100;
+}
+.left ul li {
+  list-style: none;
+  border-bottom: 1px solid white;
+  padding: 20px 0;
+}
+.left ul li a {
+  text-decoration: none;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+.left p {
+  color: white;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+}
+.left p .bi-person {
+  font-size: 40px;
+  margin-right: 5px;
+}
+#wholesale {
+  width: 330px;
+  height: 44px;
+  background-color: #db262a;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  border: none;
+  margin: 20px auto;
+}
+#close {
+  display: none;
+}
+.bi-x-square-fill {
+  font-size: 50px;
+  border-radius: 0 !important;
+  border: none;
+  color: #db262a;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 370px;
+}
+
+@media screen and (max-width: 1200px) {
+  #search {
+    display: none;
+  }
+  #Sale {
+    display: none;
+  }
+  .person-icon {
+    display: none;
+  }
+  .search_icon {
+    display: block;
+  }
+  #other-icon {
+    display: flex;
+    width: 40%;
+  }
+  #open {
+    display: block;
+  }
+  #logo {
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  #open {
+    margin-left: 10px;
+  }
+  #other-icon {
+    margin-right: 40px;
+  }
+}
+/* ------------------top_Nav---------------------- */
+/* -------NavBar-------------- */
+#nav_bar {
+  height: 53px;
+  width: 100%;
+  background-color: #db262a;
+}
+#nav_bar nav {
+  display: flex;
+  justify-content: center;
+}
+#nav_bar nav ul li {
+  display: inline-block;
+  margin: 15px 25px;
+  list-style: none;
+}
+#nav_bar nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  position: relative;
+}
+#nav_bar nav ul li a::after {
+  content: "";
+  background-color: white;
+  height: 1px;
+  width: 0;
+  left: 0;
+  bottom: -3px;
+  position: absolute;
+  transition: all 0.5s;
+}
+#nav_bar nav ul li a:hover::after {
+  width: 100%;
+}
+/* --------------------NavBar------------------------ */
+@media screen and (max-width: 1200px) {
+  #nav_bar {
+    display: none;
+  }
+}
+#dropdown {
+  width: 100%;
+  min-height: 335px;
+  background-color: black;
+  color: white;
+  display: none;
+  position: fixed;
+  z-index: 99;
+}
+#drop-image {
+  width: 270px;
+  height: 270px;
+  /* border: 2px solid white; */
+  margin-left: 350px;
+  margin-top: 20px;
+}
+#drop-image img {
+  width: 100%;
+  height: 100%;
+}
+#drop-list {
+  margin: 20px 50px;
+  width: 300px;
+  height: auto;
+  border-right: 1px solid white;
+}
+#drop-list ul li {
+  list-style: none;
+  margin: 20px 15px 0 0;
+  border-bottom: 1px solid white;
+  padding-bottom: 10px;
+}
+#drop-list ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 12px;
+  font-weight: 400;
+}
+#drop-list ul li a .bi-chevron-right {
+  font-size: 10px;
+  font-weight: bolder;
+  margin-right: 5px;
+}
+/* --------Animated Slider---------- */
+#animatedSlide {
+  cursor: pointer;
+}
+/* -------------Main Slide------------ */
+#myCarousel {
+  cursor: pointer;
+  width: 100%;
+}
+/* ----------Policies--------- */
+.item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.item i {
+  font-size: 50px;
+  color: #db262a;
+}
+.item .policies {
+  line-height: 12px;
+}
+.item .policies h5 {
+  font-size: 18px;
+  font-weight: 600;
+}
+.item .policies p {
+  font-size: 15px;
+}
+/* -----------------Other Button--------------- */
+.other-btn {
+  width: 100%;
+  height: 15vh;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+.other-btn button {
+  font-size: 16px;
+  color: #000;
+  padding: 12px 35px;
+  border: 1px solid rgba(0, 0, 0, 0.493);
+  border-radius: 50px;
+  background-color: transparent;
+}
+.other-btn .btn1 {
+  background-color: #db262a;
+  border: none;
+  color: #fff;
+}
+@media screen and (max-width: 540px) {
+  .other-btn {
+    gap: 10px;
+  }
+  /* .other-btn button {
+    font-size: 12px;
+    padding: 10px 25px;
+  } */
+}
+@media screen and (max-width: 480px) {
+  .other-btn {
+    gap: 10px;
+  }
+  .other-btn button {
+    font-size: 14px;
+    padding: 10px 25px;
+  }
+}
+/* -----------------Other Button--------------- */
+/* ---------------About Us-------------- */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+.about {
+  width: 100%;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  position: relative;
+}
+.about-left1 {
+  width: 650px;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+.about-left1 .outer-layer1 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background-color: rgb(0, 0, 0, 0.3);
+  opacity: 0;
+  z-index: 2;
+  transition: all ease 0.5s;
+}
+.about-left1:hover .outer-layer1 {
+  opacity: 1;
+}
+.about-left1:hover img {
+  transform: scale(1.1);
+}
+.about-left1 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all ease 0.5s;
+}
+.about-right1 {
+  width: 650px;
+  height: 100%;
+  padding: 150px 0;
+}
+.about-right1 h1 {
+  margin-bottom: 50px;
+  font-weight: 600;
+}
+.about-right1 p {
+  line-height: 23px;
+}
+.about2 {
+  width: 100%;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap-reverse;
+  position: relative;
+}
+.about-left2 .outer-layer2 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background-color: rgb(0, 0, 0, 0.3);
+  opacity: 0;
+  z-index: 2;
+  transition: all ease 0.5s;
+}
+.about-left2:hover .outer-layer2 {
+  opacity: 1;
+}
+.about-left2:hover img {
+  transform: scale(1.1);
+}
+.about-left2 {
+  width: 650px;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+.about-left2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all ease 0.5s;
+}
+.about-right2 {
+  width: 650px;
+  height: 100%;
+  padding: 150px 0;
+}
+.about-right2 h1 {
+  margin-bottom: 50px;
+  font-weight: 600;
+}
+.about-right2 p {
+  line-height: 23px;
+}
+
+/* ---------------About Us-------------- */
+
+/* ---------Footer---------- */
+#content-one h1 {
+  font-weight: bold;
+}
+#content-one p {
+  font-weight: 500;
+}
+#subscribe {
+  background-image: url(Images/Smokebg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+  text-align: center;
+}
+#subscribe h1 {
+  margin-top: 40px;
+  font-size: 40px;
+  font-family: system-ui, "Segoe UI", "Open Sans", "Helvetica Neue", sans-serif;
+  font-weight: bolder;
+}
+#subscribe input {
+  width: 380px;
+  height: 50px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  padding-left: 20px;
+}
+#subscribe button {
+  border-radius: 25px;
+  height: 50px;
+  width: 130px;
+  border: none;
+  outline: none;
+  font-weight: bold;
+}
+#content-Two {
+  background-color: black;
+  color: white;
+}
+#content-Two img {
+  padding-left: 100px;
+}
+#content-Two a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+#content-Two a:hover {
+  color: rgb(187, 4, 4);
+}
+#content-Two p #fIcon:hover {
+  color: blue;
+}
+#content-Two p #wIcon:hover {
+  color: green;
+}
+#content-Two p #twIcon:hover {
+  color: skyblue;
+}
+#content-Two p #iIcon:hover {
+  color: yellow;
+}
+#copyRight p {
+  color: black;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* ----------------Zoom Amination--------------------- */
+#zoom {
+  width: 90%;
+}
+#parent {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+#parent img {
+  transition: 0.5s;
+}
+#parent .child {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  /* background: linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)); */
+  top: 0;
+  left: 0;
+}
+#parent:hover img {
+  transform: scale(1.1);
+}
+#parent:hover .child {
+  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3));
+}
+
+/* ---------------------Products---------------------- */
+/* -----------1-------- */
+.outer-1 {
+  position: relative;
+  overflow: hidden;
+}
+.inner-1 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transition: 5s;
+}
+.outer-1:hover .inner-1 {
+  background-image: url("Product Images/Img1b.jpg");
+  background-size: cover;
+  background-position: center;
+}
+/* -------------2--------------- */
+.outer-2 {
+  position: relative;
+  overflow: hidden;
+}
+.inner-2 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transition: 5s;
+}
+.outer-2:hover .inner-2 {
+  background-image: url("Product Images/Img2b.webp");
+  background-size: cover;
+  background-position: center;
+}
+/* ---------3------------ */
+.outer-3 {
+  position: relative;
+  overflow: hidden;
+}
+.inner-3 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transition: 5s;
+}
+.outer-3:hover .inner-3 {
+  background-image: url("Product Images/Img3b.webp");
+  background-size: cover;
+  background-position: center;
+}
+/* --------------5------------------ */
+.outer-5 {
+  position: relative;
+  overflow: hidden;
+}
+.inner-5 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transition: 5s;
+}
+.outer-5:hover .inner-5 {
+  background-image: url("Product Images/Img5b.webp");
+  background-size: cover;
+  background-position: center;
+}
+/* --------------6----------------- */
+.outer-6 {
+  position: relative;
+  overflow: hidden;
+}
+.inner-6 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transition: 5s;
+}
+.outer-6:hover .inner-6 {
+  background-image: url("Product Images/Img6b.webp");
+  background-size: cover;
+  background-position: center;
+}
+/* ------------7---------------- */
+.outer-7 {
+  position: relative;
+  overflow: hidden;
+}
+.inner-7 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transition: 5s;
+}
+.outer-7:hover .inner-7 {
+  background-image: url("Product Images/Img7b.webp");
+  background-size: cover;
+  background-position: center;
+}
+/* -------------8--------------- */
+.outer-8 {
+  position: relative;
+  overflow: hidden;
+}
+.inner-8 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transition: 5s;
+}
+.outer-8:hover .inner-8 {
+  background-image: url("Product Images/Img8b.webp");
+  background-size: cover;
+  background-position: center;
+}
+/* -------------9------------------ */
+.outer-9 {
+  position: relative;
+  overflow: hidden;
+}
+.inner-9 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transition: 5s;
+}
+.outer-9:hover .inner-9 {
+  background-image: url("Product Images/Img9b.webp");
+  background-size: cover;
+  background-position: center;
+}
+/* ---------------------10------------------------ */
+.outer-10 {
+  position: relative;
+  overflow: hidden;
+}
+.inner-10 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transition: 5s;
+}
+.outer-10:hover .inner-10 {
+  background-image: url("Product Images/Img10b.jpg");
+  background-size: cover;
+  background-position: center;
+}

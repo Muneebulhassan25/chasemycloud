@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- --------Bootstrap icon--------------- -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css"
+    />
+    <!-- ---------Bootstrap all cdn----------- -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
+      integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
+      integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF"
+      crossorigin="anonymous"
+    ></script>
+    <!-- ---------External css file-------------- -->
+    <link rel="stylesheet" href="CSS/style.css" />
+    <!-- ---------owl carousel css---------- -->
+    <link rel="stylesheet" href="CSS/owl.carousel.css" />
+    <link rel="stylesheet" href="CSS/owl.theme.green.css" />
+    <!-- -----------Atropos----------- -->
+    <link rel="stylesheet" href="atropos/atropos.min.css" />
+    <!-- ---------JQuery--------- -->
+    <script src="JS/jquery.min.js"></script>
+    <!-- -----------Owl Carousel Js-------------- -->
+    <script src="JS/owl.carousel.min.js"></script>
+    <!-- ----------JQuery Scrollup Plugin------------- -->
+    <script src="JS/jquery.scrollUp.min.js"></script>
+    <title>Chase My Cloud</title>
+    <link rel="icon" type="image/x-icon" href="Images/logo1.png" />
+  </head>
+  <body>
+    <div class="top_Nav">
+      <span id="open" onclick="openmenu()"><i class="bi bi-list"></i></span>
+      <div id="logo">
+        <img src="Images/logo1.png" />
+      </div>
+      <div id="search">
+        <div class="search-box">
+          <input type="search" placeholder="Search the products" />
+          <label for="" class="icon">
+            <i class="bi bi-search"></i>
+          </label>
+        </div>
+      </div>
+      <button id="Sale">WHOLESALE</button>
+      <div id="other-icon">
+        <span><i class="bi bi-person person-icon"></i></span>
+        <span><i class="bi bi-cart3"></i></span>
+        <span><i class="bi bi-search search_icon"></i></span>
+      </div>
+      <div class="left" id="side-menu">
+        <ul>
+          <li><a href="">NEW ARRIVALS</a></li>
+          <li><a href="">HARDWARE</a></li>
+          <li><a href="">ACCESSORIES</a></li>
+          <li><a href="">DISPOSABLES</a></li>
+          <li><a href="">E-JUICE</a></li>
+          <li><a href="">TANKS</a></li>
+          <li><a href="">CLEARANCE</a></li>
+        </ul>
+        <button id="wholesale">WHOLESALE</button>
+        <p>
+          <i class="bi bi-person"></i>
+          Account
+        </p>
+      </div>
+      <div id="close" onclick="closemenu()">
+        <i class="bi bi-x-square-fill"></i>
+      </div>
+    </div>
+    <!-- -----------------top_Nav--------------------- -->
+    <!-- ---------NavBar-------------- -->
+    <div id="nav_bar">
+      <nav>
+        <ul>
+          <li><a href="">NEW ARRIVALS</a></li>
+          <li class="nav-menu1"><a href="">HARDWARE</a></li>
+          <li class="nav-menu2"><a href="">ACCESSORIES</a></li>
+          <li class="nav-menu3"><a href="">DISPOSABLES</a></li>
+          <li class="nav-menu4"><a href="">E-JUICE</a></li>
+          <li class="nav-menu5"><a href="">TANKS</a></li>
+          <li class="nav-menu6"><a href="">CLEARANCE</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="dropdown1" id="dropdown">
+      <div id="drop-image">
+        <img src="Images/card3.jpg" />
+      </div>
+      <div id="drop-list">
+        <h2>DEVICES</h2>
+        <ul>
+          <li>
+            <a href=""
+              ><i class="bi bi-chevron-right"></i> ALL-IN-ON (AIO) KITS</a
+            >
+          </li>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> PODS SYSTEM</a>
+          </li>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> MODS</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="dropdown2" id="dropdown">
+      <div id="drop-image">
+        <img src="Images/card4.jpg" />
+      </div>
+      <div id="drop-list">
+        <h2>Accessories</h2>
+        <ul>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> COILS</a>
+          </li>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> COTTON</a>
+          </li>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> BATTERIES</a>
+          </li>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> REPLACEMENT PODS</a>
+          </li>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> EMPTY CARTRIDGES</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="dropdown3" id="dropdown">
+      <div id="drop-image">
+        <img src="Images/card2.jpg" />
+      </div>
+      <div id="drop-list">
+        <h2>Disposables</h2>
+        <ul>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> IVG</a>
+          </li>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> JUICE HEAD BARS</a>
+          </li>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> GEEK BAR</a>
+          </li>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> ESCO BARS</a>
+          </li>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> RUFPUF KLIKIT</a>
+          </li>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> SLUGGER</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="dropdown4" id="dropdown">
+      <div id="drop-image">
+        <img src="Images/card7.webp" />
+      </div>
+      <div id="drop-list">
+        <h2>TOP BRANDS</h2>
+        <ul>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> VGDO</a>
+          </li>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> HI DRIP</a>
+          </li>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> NAKED 100</a>
+          </li>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> FCUKIN FLAVA</a>
+          </li>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> SAUCY</a>
+          </li>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> SALT BAE 50</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="dropdown5" id="dropdown">
+      <div id="drop-image">
+        <img src="Images/card5.jpg" />
+      </div>
+      <div id="drop-list">
+        <h2>Tanks</h2>
+        <ul>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> SUB OHM TANKS</a>
+          </li>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> RDA</a>
+          </li>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> RTA</a>
+          </li>
+          <li>
+            <a href=""><i class="bi bi-chevron-right"></i> DISPOSABLES TANKS</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <!-- ---------NavBar-------------- -->
+    <!-- --------Animated Slide Bar--------- -->
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-12">
+          <div class="my-anim owl-carousel owl-theme mt-3" id="animatedSlide">
+            <div class="item">
+              <img src="Images/Sm-1.jpg" alt="" />
+            </div>
+            <div class="item">
+              <img src="Images/Sm-2.jpg" alt="" />
+            </div>
+            <div class="item">
+              <img src="Images/Sm-3.jpg" alt="" />
+            </div>
+            <div class="item">
+              <img src="Images/Sm-4.jpg" alt="" />
+            </div>
+            <div class="item">
+              <img src="Images/Sm-5.jpg" alt="" />
+            </div>
+            <div class="item">
+              <img src="Images/Sm-6.jpg" alt="" />
+            </div>
+            <div class="item">
+              <img src="Images/Sm-7.jpg" alt="" />
+            </div>
+            <div class="item">
+              <img src="Images/Sm-8.jpg" alt="" />
+            </div>
+            <div class="item">
+              <img src="Images/Sm-9.jpg" alt="" />
+            </div>
+            <div class="item">
+              <img src="Images/Sm-10.jpg" alt="" />
+            </div>
+            <div class="item">
+              <img src="Images/Sm-11.jpg" alt="" />
+            </div>
+            <div class="item">
+              <img src="Images/Sm-12.jpg" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ---------Main Slide----------- -->
+    <div
+      id="myCarousel"
+      class="carousel slide carousel-fade mt-4"
+      data-bs-ride="carousel"
+    >
+      <ol class="carousel-indicators">
+        <li
+          data-bs-target="#myCarousel"
+          data-bs-slide-to="0"
+          class="active"
+        ></li>
+        <li data-bs-target="#myCarousel" data-bs-slide-to="1"></li>
+        <li data-bs-target="#myCarousel" data-bs-slide-to="2"></li>
+        <li data-bs-target="#myCarousel" data-bs-slide-to="3"></li>
+        <li data-bs-target="#myCarousel" data-bs-slide-to="4"></li>
+        <li data-bs-target="#myCarousel" data-bs-slide-to="5"></li>
+        <li data-bs-target="#myCarousel" data-bs-slide-to="6"></li>
+        <li data-bs-target="#myCarousel" data-bs-slide-to="7"></li>
+        <li data-bs-target="#myCarousel" data-bs-slide-to="8"></li>
+        <li data-bs-target="#myCarousel" data-bs-slide-to="9"></li>
+        <li data-bs-target="#myCarousel" data-bs-slide-to="10"></li>
+      </ol>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="Images/slide1.webp" alt="slide1" class="d-block w-100" />
+        </div>
+        <div class="carousel-item">
+          <img src="Images/slide2.webp" alt="slide2" class="d-block w-100" />
+        </div>
+        <div class="carousel-item">
+          <img src="Images/slide3.webp" alt="slide3" class="d-block w-100" />
+        </div>
+        <div class="carousel-item">
+          <img src="Images/slide4.webp" alt="slide4" class="d-block w-100" />
+        </div>
+        <div class="carousel-item">
+          <img src="Images/slide5.webp" alt="slide5" class="d-block w-100" />
+        </div>
+        <div class="carousel-item">
+          <img src="Images/slide6.webp" alt="slide6" class="d-block w-100" />
+        </div>
+        <div class="carousel-item">
+          <img src="Images/slide7.webp" alt="slide7" class="d-block w-100" />
+        </div>
+        <div class="carousel-item">
+          <img src="Images/slide8.webp" alt="slide8" class="d-block w-100" />
+        </div>
+        <div class="carousel-item">
+          <img src="Images/slide9.webp" alt="slide9" class="d-block w-100" />
+        </div>
+        <div class="carousel-item">
+          <img src="Images/slide10.webp" alt="slide10" class="d-block w-100" />
+        </div>
+        <div class="carousel-item">
+          <img src="Images/slide11.webp" alt="slide11" class="d-block w-100" />
+        </div>
+      </div>
+    </div>
+    <!-- -----------------Policies------------------- -->
+    <div class="container">
+      <div class="my-policy owl-carousel owl-theme mt-3">
+        <div class="item">
+          <i class="bi bi-truck"></i>
+          <div class="policies">
+            <h5>Free Shipping</h5>
+            <p class="text-muted">Above Rs 5000</p>
+          </div>
+        </div>
+        <div class="item">
+          <i class="bi bi-headphones"></i>
+          <div class="policies">
+            <h5>Guaranteed Authentic</h5>
+            <p class="text-muted">Products</p>
+          </div>
+        </div>
+        <div class="item">
+          <i class="bi bi-cash"></i>
+          <div class="policies">
+            <h5>Reasonable Price</h5>
+            <p class="text-muted">Guaranteed</p>
+          </div>
+        </div>
+        <div class="item">
+          <i class="bi bi-arrow-counterclockwise"></i>
+          <div class="policies">
+            <h5>Easy Return</h5>
+            <p class="text-muted">Policy</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ----------------Animated Image--------------- -->
+    <div class="container-fluid mt-3" id="zoom">
+      <div class="row">
+        <div class="col-lg-6 col-12 mb-lg-0 mb-2">
+          <div id="parent">
+            <img src="Images/card1.jpg" width="100%" />
+            <div class="child"></div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-6">
+          <div id="parent">
+            <img src="Images/card2.jpg" width="100%" />
+            <div class="child"></div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-6">
+          <div id="parent">
+            <img src="Images/card3.jpg" width="100%" />
+            <div class="child"></div>
+          </div>
+        </div>
+      </div>
+      <div class="row mt-3">
+        <div class="col-lg-3 col-6 mb-lg-0 mb-2">
+          <div id="parent">
+            <img src="Images/card4.jpg" width="100%" />
+            <div class="child"></div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-6">
+          <div id="parent">
+            <img src="Images/card5.jpg" width="100%" />
+            <div class="child"></div>
+          </div>
+        </div>
+        <div class="col-lg-6 col-12">
+          <div id="parent">
+            <img src="Images/card6.jpg" width="100%" />
+            <div class="child"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- --------------Other Button------- -->
+    <div class="other-btn">
+      <button class="btn1">New Arrivals</button>
+      <button>Best Sellers</button>
+      <button>Clearance</button>
+    </div>
+    <!-- --------------Other Button------- -->
+
+    <!-- ---------------Products------------------- -->
+    <div id="hero">
+      <div class="my-pro owl-carousel owl-theme mt-3">
+        <div class="outer-1">
+          <div class="item"><img src="Product Images/Img1a.jpg" /></div>
+          <div class="inner-1"></div>
+        </div>
+        <div class="outer-2">
+          <div class="item"><img src="Product Images/Img2a.webp" /></div>
+          <div class="inner-2"></div>
+        </div>
+        <div class="outer-3">
+          <div class="item"><img src="Product Images/Img3a.png" /></div>
+          <div class="inner-3"></div>
+        </div>
+        <div class="outer-4">
+          <div class="item"><img src="Product Images/Img4.png" /></div>
+          <div class="inner-4"></div>
+        </div>
+        <div class="outer-5">
+          <div class="item"><img src="Product Images/Img5a.webp" /></div>
+          <div class="inner-5"></div>
+        </div>
+        <div class="outer-6">
+          <div class="item"><img src="Product Images/Img6a.webp" /></div>
+          <div class="inner-6"></div>
+        </div>
+        <div class="outer-7">
+          <div class="item"><img src="Product Images/Img7a.webp" /></div>
+          <div class="inner-7"></div>
+        </div>
+        <div class="outer-8">
+          <div class="item"><img src="Product Images/Img8a.webp" /></div>
+          <div class="inner-8"></div>
+        </div>
+        <div class="outer-9">
+          <div class="item"><img src="Product Images/Img9a.png" /></div>
+          <div class="inner-9"></div>
+        </div>
+        <div class="outer-10">
+          <div class="item"><img src="Product Images/Img10a.webp" /></div>
+          <div class="inner-10"></div>
+        </div>
+      </div>
+    </div>
+    <!-- --------------Banner---------------- -->
+    <img src="Images/Banner.jpg" alt="banner" width="100%" class="mt-5" />
+    <!-- ---------------About Us--------------- -->
+    <div class="about">
+      <div class="about-left1">
+        <div class="outer-layer1"></div>
+        <img src="Images/manvape2.jpg" alt="" />
+      </div>
+      <div class="about-right1">
+        <h1>About Chase My Cloud</h1>
+        <p>
+          Chase My Cloud is your premium online vape shop in Pakistan. Get
+          yourself geared up with the latest technologies and products available
+          in the market, and find them at our vape store in Pakistan! At Chase
+          My Cloud, we believe in selling everything related vapes. We provide
+          top quality products in the most market competitive prices, making us
+          a leading online store for vape products. Are you looking for vape
+          kits? Vape juices? Salt nics? Pods, coils, mods, or tanks? Name
+          anything you can and we will have it in our online store. You can also
+          find all top brands for vape kits, vape juices, and salt nics
+          available at our online store.
+        </p>
+      </div>
+    </div>
+    <div class="about2">
+      <div class="about-right2">
+        <h1>Why Choose Chase My Cloud?</h1>
+        <p>
+          Chase My Cloud offers the highest quality vaping equipment including
+          all the relevant accessories, as well as vaporizers, tanks, and
+          e-liquids. Not just any ordinary vapes, but we offer the most
+          top-notch mech mods available in the market. We only have one goal in
+          mind, and that is to leave our customers utterly delighted by
+          providing the best quality vaping equipment at reasonable rates.
+          <br /><br />
+          High quality and excellent vaping equipment aside, Chase My Cloud
+          really is the best vape shop in Pakistan. Not just physically, but you
+          can buy online vape in Pakistan too from our website. Our team is
+          working tirelessly to ensure the best customer service possible. We
+          generously receive constructive criticism to fill the improvement gap.
+          We provide quick deliveries throughout the major cities of Pakistan.
+        </p>
+      </div>
+      <div class="about-left2">
+        <div class="outer-layer2"></div>
+        <img src="Images/new.webp" alt="" />
+      </div>
+    </div>
+    <!-- ---------------About Us--------------- -->
+    <!-- ----------------Location------------- -->
+    <img
+      src="Images/Location.webp"
+      alt=""
+      width="100%"
+      class="img-fluid mt-5"
+    />
+    <!-- ------------Footer--------------- -->
+    <div class="container-fluid mt-5">
+      <div class="row justify-content-center" id="content-one">
+        <div class="col-9">
+          <h1 class="text-center mb-5">Best Vape Shop In Pakistan</h1>
+          <p class="text-center">
+            As Chase My Cloud is the leading vape store in Pakistan, our aim is
+            also to properly guide our customers to make sure that they make an
+            informed decision. Especially for the customers who are relatively
+            new to the world of vaping, as they need maximum consultation
+            possible. Our entire staff is extremely professional and is known to
+            guide you in the right direction. Therefore, if you are a beginner
+            vaper, our advice to you would be to procure the merchandise
+            physically rather than shopping online. However, if you still want
+            to buy vape online, do not worry, as we provide a 24/7 chat option
+            on our website. You can clear out all of your queries by asking the
+            most convoluted questions regarding vaping. Our representatives will
+            always guide you in the right direction by comprehending your
+            desires and requirements and suggesting the most suitable product
+            for you. With that being said, please feel free to browse through
+            our inventory of the best vaping equipment in Pakistan. If you have
+            any queries, feel free to use the chat box or you can reach out to
+            us via calling us directly on our phone.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="container-fluid mt-5" id="subscribe">
+      <div class="row">
+        <div class="col-12 mb-5">
+          <h1>Subscribe To Our Newsletter</h1>
+          <p>Get the latest updates on new products and upcoming sales</p>
+          <input type="email" placeholder="Enter Email Address" />
+          <button class="btn btn-danger ms-2">Submit</button>
+        </div>
+      </div>
+    </div>
+    <div class="container-fluid" id="content-Two">
+      <div class="row">
+        <div class="col-lg-3 col-md-6 col-12 mt-4">
+          <img src="Images/logo1.png" alt="logo" width="250px" />
+        </div>
+        <div class="col-lg-3 col-md-6 col-12 mt-5">
+          <h5>CATEGORIES</h5>
+          <p><a href="#">New Arrivals</a></p>
+          <p><a href="#">Hardware</a></p>
+          <p><a href="#">Accessories</a></p>
+          <p><a href="#">Disposables</a></p>
+          <p><a href="#">E-Juice</a></p>
+          <p><a href="#">Tanks</a></p>
+          <p><a href="#">Clearance</a></p>
+        </div>
+        <div class="col-lg-3 col-md-6 col-12 mt-5">
+          <h5>QUICK LINKS</h5>
+          <p><a href="#">Home</a></p>
+          <p><a href="#">About</a></p>
+          <p><a href="#">Contact</a></p>
+          <p><a href="#">Shop All</a></p>
+          <p><a href="#">Terms & Condition</a></p>
+          <p><a href="#">Privacy Policy</a></p>
+          <p><a href="#">Blogs</a></p>
+          <p><a href="#">Return & Refund</a></p>
+        </div>
+        <div class="col-lg-3 col-md-6 col-12 mt-5">
+          <h5>FOLLOW US</h5>
+          <p class="mt-5">
+            <i class="bi bi-facebook ms-3" id="fIcon"></i
+            ><i class="bi bi-whatsapp ms-5" id="wIcon"></i
+            ><i class="bi bi-twitter ms-5" id="twIcon"></i
+            ><i class="bi bi-instagram ms-5" id="iIcon"></i
+            ><i class="bi bi-tiktok ms-5"></i>
+          </p>
+        </div>
+      </div>
+      <div class="row bg-light" id="copyRight">
+        <div class="col-12 mt-4 mb-2">
+          <p>
+            <i class="bi bi-c-circle"></i>2023 Chasemycloud. All Rights
+            Reserved. Designed & Developed by Mean3 Pvt Ltd
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+      integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script src="JS/script.js"></script>
+  </body>
+</html>
